@@ -1,0 +1,494 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عن المتجر - بريق</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>بريق</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="index.html#shop">تسوق الآن</a></li>
+                    <li><a href="about.html">عن المتجر</a></li>
+                    <li><a href="#">تواصل معنا</a></li>
+                    <li class="cart-icon"><a href="#">🛒 السلة (0)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">قصة بريق</h2>
+                <p class="about-text">
+                    بدأ متجر <strong>"بريق"</strong> بشغف نحو الجمال والتفاصيل الصغيرة التي تمنح المرأة ثقة لا حدود لها. نحن نؤمن أن الإكسسوار ليس مجرد قطعة زينة، بل هو انعكاس للشخصية والذوق الرفيع.
+                </p>
+                
+                <div class="about-features">
+                    <div class="feature">
+                        <h3>جودة عالية</h3>
+                        <p>نختار قطعنا بعناية فائقة لضمان لمعان يدوم طويلاً وتصاميم مقاومة للصدأ.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>تصاميم حصرية</h3>
+                        <p>نجمع بين الحداثة واللمسات الكلاسيكية لنقدم لك قطعاً تناسب كافة مناسباتك.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>شحن سريع</h3>
+                        <p>نهتم بوصول أناقتك إليك في أسرع وقت ممكن وبأفضل تغليف يليق بك.</p>
+                    </div>
+                </div>
+
+                <div class="vision">
+                    <h3>رؤيتنا</h3>
+                    <p>أن نكون الوجهة الأولى لكل امرأة تبحث عن "البريق" في حياتها اليومية وفي مناسباتها الخاصة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; ٢٠٢٦ متجر بريق. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة التسوق - بريق</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* إضافة تنسيق بسيط للتأكد من أن الصورة تظهر بشكل لائق */
+        .cart-info img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-left: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>بريق</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="index.html#shop">تسوق الآن</a></li>
+                    <li><a href="about.html">عن المتجر</a></li>
+                    <li><a href="cart.html">🛒 السلة</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="cart-section">
+        <div class="container">
+            <h2 class="section-title">سلة المشتريات</h2>
+            
+            <div class="cart-container">
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>المنتج</th>
+                            <th>السعر</th>
+                            <th>الكمية</th>
+                            <th>المجموع</th>
+                            <th>إزالة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="cart-info">
+                                    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&q=80&w=200" alt="قلادة البريق الذهبية">
+                                    <span>قلادة البريق الذهبية</span>
+                                </div>
+                            </td>
+                            <td>١٥٠ ر.س</td>
+                            <td><input type="number" value="1" min="1"></td>
+                            <td>١٥٠ ر.س</td>
+                            <td><button class="remove-btn">×</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="cart-summary">
+                    <h3>ملخص الطلب</h3>
+                    <div class="summary-item">
+                        <span>المجموع الفرعي:</span>
+                        <span>١٥٠ ر.س</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>الشحن:</span>
+                        <span>٢٥ ر.س</span>
+                    </div>
+                    <hr>
+                    <div class="summary-item total">
+                        <span>الإجمالي:</span>
+                        <span>١٧٥ ر.س</span>
+                    </div>
+                    <button class="checkout-btn">إتمام الشراء</button>
+                    <a href="index.html#shop" class="continue-shopping">متابعة التسوق</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; ٢٠٢٦ متجر بريق. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا - بريق</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-container {
+            padding: 80px 10%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+        .contact-info h2 { color: #DBA39A; margin-bottom: 20px; }
+        .contact-form {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background: #fdfdfd;
+        }
+        .submit-btn {
+            background: #DBA39A;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            width: 100%;
+        }
+        .info-item { margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">بريق</div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="shop.html">المتجر</a></li>
+                <li><a href="about.html">عن المتجر</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+                <li><a href="cart.html">السلة (0)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>يسعدنا تواصلك</h2>
+                <p>لديك استفسار أو طلب خاص؟ لا تترددي في التواصل معنا عبر النموذج أو القنوات التالية:</p>
+                <div class="info-item">
+                    <strong>📍 الموقع:</strong> الرياض، المملكة العربية السعودية
+                </div>
+                <div class="info-item">
+                    <strong>📧 البريد:</strong> info@bareeq-store.com
+                </div>
+                <div class="info-item">
+                    <strong>📞 الهاتف:</strong> +966 500 000 000
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <label>الاسم بالكامل</label>
+                        <input type="text" placeholder="أدخلي اسمك">
+                    </div>
+                    <div class="form-group">
+                        <label>البريد الإلكتروني</label>
+                        <input type="email" placeholder="example@mail.com">
+                    </div>
+                    <div class="form-group">
+                        <label>الرسالة</label>
+                        <textarea rows="5" placeholder="كيف يمكننا مساعدتك؟"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 متجر بريق. جميع الحقوق محفوظة.</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر بريق - للإكسسوارات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">بريق</div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="shop.html">المتجر</a></li>
+                <li><a href="about.html">عن المتجر</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+                <li><a href="cart.html">السلة (0)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>تألقي بجمال فريد</h1>
+                <p>مجموعة حصرية من الإكسسوارات التي تحكي قصتك.</p>
+                <a href="shop.html" class="btn">تسوقي الآن</a>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <h2>وصل حديثاً</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=500" alt="عقد ذهبي">
+                    <h3>عقد اللؤلؤ الكلاسيكي</h3>
+                    <p>١٥٠ ر.س</p>
+                    <button class="add-to-cart">إضافة للسلة</button>
+                </div>
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 متجر بريق. جميع الحقوق محفوظة.</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسوق الآن - بريق</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* إضافة ستايل سريع للتأكد من وضوح الصور */
+        .product-item img {
+            width: 100%;
+            height: 300px; /* توحيد الطول للصور */
+            object-fit: cover; /* جعل الصورة تغطي المساحة بوضوح */
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>بريق</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="shop.html">تسوق الآن</a></li>
+                    <li><a href="about.html">عن المتجر</a></li>
+                    <li><a href="cart.html">🛒 السلة</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="shop-header">
+        <div class="container">
+            <h2>جميع المقتنيات</h2>
+            <p>اكتشفي بريقك الخاص مع مجموعتنا المختارة بعناية</p>
+        </div>
+    </section>
+
+    <section class="products-page">
+        <div class="container">
+            <div class="product-grid">
+                
+                <div class="product-item">
+                    <div class="badge">الأكثر مبيعاً</div>
+                    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&q=80&w=1000" alt="قلادة البريق">
+                    <h3>قلادة البريق الذهبية</h3>
+                    <p class="price">١٥٠ ر.س</p>
+                    <button class="add-to-cart">أضف للسلة</button>
+                </div>
+
+                <div class="product-item">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&q=80&w=1000" alt="أقراط النجمة">
+                    <h3>أقراط النجمة اللامعة</h3>
+                    <p class="price">٨٠ ر.س</p>
+                    <button class="add-to-cart">أضف للسلة</button>
+                </div>
+
+                <div class="product-item">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&q=80&w=1000" alt="سوار الفخامة">
+                    <h3>سوار الأناقة الفضي</h3>
+                    <p class="price">١٢٠ ر.س</p>
+                    <button class="add-to-cart">أضف للسلة</button>
+                </div>
+
+                <div class="product-item">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&q=80&w=1000" alt="خاتم وهج">
+                    <h3>خاتم وهج الذهبي</h3>
+                    <p class="price">٩٠ ر.س</p>
+                    <button class="add-to-cart">أضف للسلة</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; ٢٠٢٦ متجر بريق. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+/* الإعدادات العامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #F9F5F2;
+    color: #2D2727;
+}
+
+/* القائمة العلوية */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #DBA39A;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-right: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #2D2727;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #DBA39A;
+}
+
+/* قسم الـ Hero */
+.hero {
+    height: 70vh;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('https://images.unsplash.com/photo-1576053139778-7e32f2ae3cfd?w=1200');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #DBA39A;
+    color: white;
+    text-decoration: none;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+/* شبكة المنتجات */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 50px 10%;
+}
+
+.product-card {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
